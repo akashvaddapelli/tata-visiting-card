@@ -1,0 +1,217 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Sniglet&display=swap');
+ 
+
+ @import url('https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&display=swap');
+
+ @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+
+ 
+
+
+ .container  {
+     background-color: rgb(247, 247, 245);
+     border: 1px solid;
+     width: 700px;
+     height: 350px;
+     margin: auto;
+     background-image:
+     linear-gradient(  rgba(2, 8, 97, 0.505), rgba(243, 237, 237, 0)),
+     url(images/tata-bg-pic.png);
+     background-repeat: no-repeat;
+     background-size: 60% 100%;
+     padding-left: 20px;
+     position: relative;
+     inset:0;
+     filter: contrast(100%);
+ }
+
+ .container .con-img{
+    position: absolute;
+        height: 270px;
+    width: 41%;
+    right: 0px;
+     
+ }
+ 
+
+ /* .top-left-square{
+    background-color:blue;
+    border: 1px solid rgb(236, 15, 15);
+    border-radius: 5px;
+    /* width: 500px; */
+ /* } */ */
+ --------------------------------------------- 
+ .section-1,
+ .section-2 {
+     letter-spacing: 1.1px;
+ }
+
+ .section-1 {
+     /* border: 1px solid brown; */
+     display: flex;
+     justify-content: space-between;
+     /* width: 700px; */
+     margin-top: 20px;
+     /* background-color: blue; */
+     color: white;
+     /* font-weight: 300;
+    font-family: "Ancizar Serif", serif; */
+
+
+
+ }
+
+
+ .section-1 .left-area {
+     /* margin-left: 20px; */
+     font-family: "Ancizar Serif", serif;
+     /* font-optical-sizing: auto; */
+
+     /* font-style: normal; */
+     font-weight: 500;
+     font-size: 17px;
+ }
+
+ /* .section-1 .middle-area p {
+
+} */
+
+ .section-1 .middle-area {
+     display: flex;
+     flex-direction: column;
+     justify-content: flex-start;
+     /* border: 1px solid red; */
+     width: 400px;
+     font-weight: bold;
+
+ }
+
+ ------------------------------------------- 
+ .section-2 {
+     /* border: 1px solid red; */
+     margin-left: 20px;
+
+ }
+
+ .section-2 p {
+     margin: 0;
+     font-weight: bold;
+     font-size: 50px;
+     color: yellow;
+     font-family: "Oswald", sans-serif;
+
+
+ }
+
+ .section-2 span {
+     color: white;
+     font-size: 20px;
+ }
+
+ -------------------------------------------- 
+ .section-3 {
+     /* border:2px solid black; */
+     display: flex;
+     flex-direction: column;
+ 
+ }
+
+ .section-3 p {
+     /* border: 2px solid red; */
+     margin-top: 20px;
+     width: 600px;
+     height: 46px;
+ }
+
+ /* .section-3 span { */
+     /* border: 2px solid green; */
+     /* width: 600px; */
+ /* } */
+
+ .section-3 .pics {
+     height: 45px;
+     width: 70px;
+ }
+
+ .section-3 p .img-1 {
+     width: 86px;
+
+ }
+
+ .section-3 p .img-4 {
+     width: 80px;
+
+ }
+ .section-3 span .img-6{
+    width: 65px;
+ }
+ .section-3 span .img-9{
+    width: 80px;
+ }
+ .section-3 span .img-10{
+    width: 100px;
+ }
+
+ .section-3{
+    /* border: 2px solid wheat; */
+    width: 420px;
+ }
+ 
+ 
+
+ .parent{
+    display: flex;
+   
+ }
+
+ footer{
+    display: flex;
+    /* border: 1px solid red; */
+    justify-content: space-between;
+    height: 77px;
+ }
+ footer .left-area{
+     /* border: 1px solid blueviolet; */
+     height: 40px;
+     width: 300px;
+     display: flex;
+     flex-direction: column;
+margin-top: 30px;
+margin-left: 60px;
+font-weight: bold;
+letter-spacing: 0.8px;
+    }
+
+
+ footer .right-area{
+    /* border: 1px solid black; */
+    width: 200px;
+    
+ }
+
+ /* footer .right-area img{
+    height: 70px;
+    width: 70px;
+ } */
+
+
+footer .right-area .img-dim {
+      height:30px;
+    width: 80px;
+ }
+
+ .foot-pic3{
+     width: 190px;
+     height: 40px;
+ }
+
+ 
